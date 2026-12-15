@@ -1,6 +1,6 @@
 {
   "name": "chrome-show-issue-and-mr-no",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Keep the current GitLab Issue or Merge Request number visible while scrolling.",
   "scripts": {
